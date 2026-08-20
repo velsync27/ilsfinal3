@@ -1,0 +1,581 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | ILS Collectives</title>
+    <meta name="description" content="Explore the premium digital services of ILS Collectives: web design, SEO, digital marketing, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="cursor.css">
+    
+    <link rel="stylesheet" href="services.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="ils_collectives_logo.png" type="image/png">
+    
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+<link rel="stylesheet" href="responsive-fix.css"></head>
+<body class="services-page" style="overflow: hidden;">
+    <div id="cube-overlay" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 100000; background: #050505;"></div>
+
+
+    <div class="cursor-glow"></div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="services-bg-effects">
+        <div class="services-hex-grid"></div>
+        <div class="ambient-glow-1"></div>
+        <div class="ambient-glow-2"></div>
+    </div>
+
+        <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-wrapper">
+    <img src="ils_collectives_logo.png" alt="ILS Collectives" class="nav-logo">
+
+    <div class="brand-text">
+        <a href="index.html" class="logo">
+            ILS <span>Collectives</span>
+        </a>
+
+        <span class="brand-subtitle">
+            A UNIT OF EV GROUPS
+        </span>
+    </div>
+</div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contactus.html" class="nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="team.html" class="mobile-link">Team</a>
+        <a href="portfolio.html" class="mobile-link">Portfolio</a>
+        <a href="careers.html" class="mobile-link">Careers</a>
+        <a href="contactus.html" class="mobile-link">Contact Us</a>
+    </div>
+
+    <!-- Services Hero Section -->
+    <section id="services-hero" class="services-hero">
+        <div class="services-hero-content container">
+            <h1 class="services-main-title">
+                <span class="char">O</span><span class="char">U</span><span class="char">R</span>&nbsp;
+                <span class="char">S</span><span class="char">E</span><span class="char">R</span><span class="char">V</span><span class="char">I</span><span class="char">C</span><span class="char">E</span><span class="char">S</span>
+            </h1>
+            <p class="services-subtitle">Transforming ideas into impactful digital experiences through creativity, strategy, and technology.</p>
+        </div>
+    </section>
+
+    <section id="services-list" class="services-premium-section">
+        <div class="container relative z-10">
+            <div class="premium-services-grid">
+                
+                <a href="service-branding.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-fingerprint"></i>
+                        </div>
+                        <h3 class="prem-card-title">Branding Partner</h3>
+                        <p class="prem-card-desc">Craft memorable brand identities with modern visuals that create lasting impressions and build customer trust.</p>
+                    </div>
+                </a>
+
+                <a href="service-pr.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="prem-card-title">Public Relations (Business/Personal)</h3>
+                        <p class="prem-card-desc">Strategic communication efforts that build and maintain a positive public image for your brand or personal profile.</p>
+                    </div>
+                </a>
+
+                <a href="service-video.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <h3 class="prem-card-title">Video Production</h3>
+                        <p class="prem-card-desc">High-quality promotional videos, commercials, reels, and cinematic brand films that captivate audiences.</p>
+                    </div>
+                </a>
+
+                <a href="service-photography.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+                        <h3 class="prem-card-title">Photography</h3>
+                        <p class="prem-card-desc">Professional photography services tailored to showcase your products, team, and events in the best light.</p>
+                    </div>
+                </a>
+
+                <a href="service-production.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-clapperboard"></i>
+                        </div>
+                        <h3 class="prem-card-title">Production</h3>
+                        <p class="prem-card-desc">End-to-end production services managing every creative detail from conceptualization to final delivery.</p>
+                    </div>
+                </a>
+
+                <a href="service-seo.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3 class="prem-card-title">SEO</h3>
+                        <p class="prem-card-desc">Increase online visibility through modern SEO strategies that generate sustainable organic traffic.</p>
+                    </div>
+                </a>
+
+                <a href="service-web.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="prem-card-title">Web Development</h3>
+                        <p class="prem-card-desc">Responsive, high-performance websites designed for exceptional user experience and business growth.</p>
+                    </div>
+                </a>
+
+                <a href="service-app.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="prem-card-title">App Development</h3>
+                        <p class="prem-card-desc">Custom mobile applications built with robust architecture to provide seamless interactive experiences.</p>
+                    </div>
+                </a>
+
+                <a href="service-marketing.html" class="prem-service-card" style="text-decoration: none; display: flex;">
+                    <div class="border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h3 class="prem-card-title">Digital Marketing</h3>
+                        <p class="prem-card-desc">Data-driven advertising campaigns optimized for reach, conversions, and measurable ROI.</p>
+                    </div>
+                </a>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-row">
+                        <img src="ils_collectives_logo.png" alt="ILS Collectives" class="ils-logo-footer">
+                        <div class="brand-wrapper">
+                            <a href="index.html" class="logo">ILS <span>Collectives</span></a>
+                            <span class="brand-subtitle">A Unit of EV Groups</span>
+                        </div>
+                        <img src="EV_Groups_logo.png" alt="EV Groups" class="ils-logo-footer">
+                    </div>
+                    <p class="footer-desc"> Designing digital success stories.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ilscollectives_/" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/ils-collectives/posts/?feedView=all" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.threads.com/@ilscollectives_?igshid=NTc4MTIwNjQ2YQ%3D%3D" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-threads"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/7708422420" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Direct Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="team.html">Team</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contactus.html">Contact Us</a>
+                </div>
+                <div class="footer-locations">
+                    <h4>Available In</h4>
+                    <ul>
+                        <li><a href="contactus.html">Pondicherry</a></li>
+                        <li><a href="contactus.html">Coimbatore</a></li>
+                        <li><a href="contactus.html">Chennai</a></li>
+                        <li><a href="contactus.html">Bangalore</a></li>
+                        <li><a href="contactus.html">Kerala</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="mailto:support@ilscollectives.com" class="email-link">support@ilscollectives.com</a>
+                    <p><a href="tel:+917708422420" style="color: inherit; text-decoration: none;">+91 7708422420</a></p>
+                    <p><a href="tel:+917904530400" style="color: inherit; text-decoration: none;">+91 7904530400</a></p>
+                    <p style="color: var(--text-silver); margin-top: 0.8rem;"><a href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011" target="_blank" style="color: inherit; text-decoration: none;">Address: No: 45 1 st floor, 3rd cross st, Venkata Nagar, Puducherry- 605011</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ILS Collectives. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917708422420?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <!-- Chatbot Integration -->
+    <div class="chatbot-container">
+        <div class="chatbot-window glass-card">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fa-solid fa-robot"></i> ILS Collectives Assistant
+                </div>
+                <button class="chatbot-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chatbot-body">
+                <div class="chat-msg bot-msg">
+                    <p>Hi there! How can we help you elevate your digital presence today?</p>
+                </div>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" placeholder="Type your message..." id="chat-input" disabled>
+                <button id="chat-send" disabled><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-toggle magnetic-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+            <div class="btn-glow"></div>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <script src="script.js"></script>
+    
+    <script src="cursor.js"></script>
+    
+    <script src="services.js"></script>
+
+    <script type="module">
+        import * as THREE from 'three';
+        import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+        // 1. Scene Setup
+        const scene = new THREE.Scene();
+        scene.background = new THREE.Color(0x050505);
+        scene.fog = new THREE.FogExp2(0x050505, 0.03);
+
+        // 2. Camera Setup
+        const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 100);
+        camera.position.set(0, 1.3, 6);
+        camera.lookAt(0, 1.3, 0);
+
+        // 3. Renderer Setup
+        const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: "high-performance" });
+        renderer.setPixelRatio(window.devicePixelRatio);
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.0;
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.shadowMap.enabled = true;
+        renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        
+        const overlay = document.getElementById('cube-overlay');
+        overlay.appendChild(renderer.domElement);
+
+        // 4. Cube Setup
+        const cubeSize = 1.8; 
+        const radius = 0.08; 
+        const segments = 6;
+        const geometry = new RoundedBoxGeometry(cubeSize, cubeSize, cubeSize, segments, radius);
+        
+        const material = new THREE.MeshPhysicalMaterial({
+            color: new THREE.Color(0x0055FF),
+            emissive: new THREE.Color(0x001155),
+            transmission: 1.0,
+            thickness: 1.5,
+            attenuationColor: new THREE.Color(0x0055FF),
+            attenuationDistance: 2.0,
+            ior: 1.52,
+            roughness: 0.03,
+            metalness: 0.0,
+            clearcoat: 1.0,
+            clearcoatRoughness: 0.0,
+            opacity: 1.0,
+            transparent: true,
+            side: THREE.DoubleSide
+        });
+
+        const cube = new THREE.Mesh(geometry, material);
+        cube.position.y = 1.3;
+        cube.castShadow = true;
+        cube.receiveShadow = true;
+        scene.add(cube);
+
+        // 5. Services text
+        const services = [
+            "Premium Branding",
+            "Video Production",
+            "PR(Business/Personal)",
+            "Digital Marketing",
+            "Event Management",
+            "Academy"
+        ];
+        
+        await document.fonts.ready;
+        
+        function createTextPlane(text) {
+            const canvas = document.createElement('canvas');
+            canvas.width = 1024;
+            canvas.height = 1024;
+            const ctx = canvas.getContext('2d');
+            
+            ctx.fillStyle = 'transparent';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            
+            const gradient = ctx.createLinearGradient(0, 300, 0, 700);
+            gradient.addColorStop(0, '#ffffff'); 
+            gradient.addColorStop(0.3, '#dce3ea'); 
+            gradient.addColorStop(0.5, '#b0b8c4'); 
+            gradient.addColorStop(0.7, '#838a95'); 
+            gradient.addColorStop(1, '#eaeff5'); 
+            
+            ctx.fillStyle = gradient; 
+            ctx.shadowColor = '#ffffff';
+            ctx.shadowBlur = 10;
+            ctx.font = '500 95px "Cinzel"'; 
+            ctx.fillText(text, 512, 512); 
+            
+            const texture = new THREE.CanvasTexture(canvas);
+            const planeMaterial = new THREE.MeshBasicMaterial({ 
+                map: texture, 
+                transparent: true, 
+                side: THREE.FrontSide,
+                depthWrite: false
+            });
+            const planeGeometry = new THREE.PlaneGeometry(1.4, 1.4);
+            return new THREE.Mesh(planeGeometry, planeMaterial);
+        }
+
+        const faceConfigs = [
+            { pos: [0, 0, 0.901], rot: [0, 0, 0] },
+            { pos: [0, 0.901, 0], rot: [-Math.PI / 2, 0, 0] },
+            { pos: [0, 0, -0.901], rot: [0, Math.PI, 0] },
+            { pos: [0, -0.901, 0], rot: [Math.PI / 2, 0, 0] },
+            { pos: [0.901, 0, 0], rot: [0, Math.PI / 2, 0] },
+            { pos: [-0.901, 0, 0], rot: [0, -Math.PI / 2, 0] }
+        ];
+
+        services.forEach((service, index) => {
+            const plane = createTextPlane(service);
+            const config = faceConfigs[index];
+            plane.position.set(...config.pos);
+            plane.rotation.set(...config.rot);
+            cube.add(plane);
+        });
+
+        // 6. Inner Glow
+        const innerLight = new THREE.PointLight(0x0055FF, 2.5, 3.5);
+        innerLight.position.set(0, 0, 0);
+        cube.add(innerLight);
+
+        // 7. Lighting
+        const ambientLight = new THREE.AmbientLight(0x0055FF, 0.4);
+        scene.add(ambientLight);
+
+        const keyLight = new THREE.DirectionalLight(0x0055FF, 4.0);
+        keyLight.position.set(4, 5, 3);
+        keyLight.castShadow = true;
+        keyLight.shadow.mapSize.width = 1024;
+        keyLight.shadow.mapSize.height = 1024;
+        keyLight.shadow.bias = -0.0005;
+        scene.add(keyLight);
+
+        const fillLight = new THREE.DirectionalLight(0x0033ff, 2.0);
+        fillLight.position.set(-6, 2, 2);
+        scene.add(fillLight);
+
+        // 8. Floor
+        const floorGeometry = new THREE.CircleGeometry(25, 64);
+        const floorMaterial = new THREE.MeshPhysicalMaterial({
+            color: 0x030303, roughness: 0.08, metalness: 0.7, clearcoat: 1.0, clearcoatRoughness: 0.05
+        });
+        const floor = new THREE.Mesh(floorGeometry, floorMaterial);
+        floor.rotation.x = -Math.PI / 2;
+        floor.receiveShadow = true;
+        scene.add(floor);
+
+        // 9. Soft Circular Shadow Beneath Cube
+        const shadowTexture = new THREE.TextureLoader().load("https://threejs.org/examples/textures/sprites/roundshadow.png");
+        const shadowMaterial = new THREE.MeshBasicMaterial({
+            map: shadowTexture, transparent: true, opacity: 0.7, color: 0x010101, depthWrite: false
+        });
+        const shadowDisk = new THREE.Mesh(new THREE.PlaneGeometry(3.5, 3.5), shadowMaterial);
+        shadowDisk.rotation.x = -Math.PI / 2;
+        shadowDisk.position.y = 0.01;
+        scene.add(shadowDisk);
+
+        // 11. Burst Particles Setup
+        const particleCount = 400;
+        const particleGeometry = new THREE.BufferGeometry();
+        const particlePositions = new Float32Array(particleCount * 3);
+        const particleVelocities = [];
+
+        for(let i = 0; i < particleCount; i++) {
+            particlePositions[i * 3] = 0;
+            particlePositions[i * 3 + 1] = 0;
+            particlePositions[i * 3 + 2] = 0;
+
+            const theta = Math.random() * Math.PI * 2;
+            const phi = Math.acos((Math.random() * 2) - 1);
+            const speed = 0.1 + Math.random() * 0.3;
+
+            particleVelocities.push({
+                x: Math.sin(phi) * Math.cos(theta) * speed,
+                y: Math.sin(phi) * Math.sin(theta) * speed,
+                z: Math.cos(phi) * speed
+            });
+        }
+        
+        particleGeometry.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
+        const particleMaterial = new THREE.PointsMaterial({
+            color: 0x0055FF, size: 0.15, transparent: true, opacity: 1, blending: THREE.AdditiveBlending, depthWrite: false
+        });
+
+        const particleSystem = new THREE.Points(particleGeometry, particleMaterial);
+        particleSystem.position.y = 1.3;
+        particleSystem.visible = false;
+        scene.add(particleSystem);
+
+        // 12. Animation Logic & Sequence
+        const clock = new THREE.Clock();
+        let isExploded = false;
+
+        const tl = gsap.timeline({
+            onComplete: () => {
+                isExploded = true;
+                cube.visible = false;
+                particleSystem.visible = true;
+                innerLight.intensity *= 3; 
+                
+                gsap.to(shadowDisk.material, { opacity: 0, duration: 0.5 });
+                gsap.to(innerLight, { intensity: 0, duration: 1.5, ease: "power2.out" });
+                
+                // Transition out the overlay to reveal services page
+                setTimeout(() => {
+                    gsap.to(overlay, {
+                        opacity: 0,
+                        duration: 1.5,
+                        ease: "power2.inOut",
+                        onComplete: () => {
+                            overlay.style.display = 'none';
+                            document.body.style.overflow = ''; // allow scrolling
+                        }
+                    });
+                }, 1500);
+            }
+        });
+        
+        tl.to({}, {duration: 0.8});
+        const rotDuration = 0.8;
+        const rotEase = "power2.inOut";
+
+        const targetQuats = [
+            new THREE.Quaternion().setFromEuler(new THREE.Euler(0, -Math.PI / 2, 0)),
+            new THREE.Quaternion().setFromEuler(new THREE.Euler(0, -Math.PI, 0)),
+            new THREE.Quaternion().setFromEuler(new THREE.Euler(0, -Math.PI * 1.5, 0)),
+            new THREE.Quaternion().setFromEuler(new THREE.Euler(Math.PI / 2, 0, 0)),
+            new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0))
+        ];
+
+        targetQuats.forEach((targetQuat) => {
+            const proxy = { t: 0 };
+            const startQuat = new THREE.Quaternion();
+            tl.to(proxy, {
+                t: 1, duration: rotDuration, ease: rotEase,
+                onStart: () => { startQuat.copy(cube.quaternion); },
+                onUpdate: () => { cube.quaternion.slerpQuaternions(startQuat, targetQuat, proxy.t); }
+            }, "+=0.3");
+        });
+        
+        tl.to(cube.scale, { x: 1.2, y: 1.2, z: 1.2, duration: 0.3, yoyo: true, repeat: 1, ease: "power1.inOut" }, "+=0.3");
+
+        function animate() {
+            requestAnimationFrame(animate);
+            const elapsedTime = clock.getElapsedTime();
+            if(!isExploded) {
+                cube.position.y = 1.3 + Math.sin(elapsedTime * 2.0) * 0.05;
+            } else {
+                const positions = particleGeometry.attributes.position.array;
+                for(let i = 0; i < particleCount; i++) {
+                    positions[i * 3] += particleVelocities[i].x;
+                    positions[i * 3 + 1] += particleVelocities[i].y;
+                    positions[i * 3 + 2] += particleVelocities[i].z;
+                    particleVelocities[i].y -= 0.005;
+                    particleVelocities[i].x *= 0.98;
+                    particleVelocities[i].z *= 0.98;
+                }
+                particleGeometry.attributes.position.needsUpdate = true;
+                if(particleMaterial.opacity > 0) {
+                    particleMaterial.opacity -= 0.015;
+                }
+            }
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        // 13. Handle Resize
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+</html>

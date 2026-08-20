@@ -1,0 +1,397 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet The Team | ILS Collectives</title>
+    <meta name="description"
+        content="Meet the core minds transforming ideas into digital experiences at ILS Collectives.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="cursor.css">
+
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="team.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="ils_collectives_logo.png" type="image/png">
+<link rel="stylesheet" href="responsive-fix.css"></head>
+
+<body class="team-page services-page">
+    <div class="cursor-glow"></div>
+
+    <div id="intro-cinematic">
+        <div class="intro-fog"></div>
+        <div class="intro-content-wrapper">
+            <div class="mascot-container">
+                <img src="cartoon.png" class="mascot-img" alt="ILS Mascot">
+            </div>
+            <div class="intro-text-block">
+                <h1 class="intro-minds-title">
+                    <span class="char">M</span><span class="char">E</span><span class="char">E</span><span
+                        class="char">T</span>&nbsp;
+                    <span class="char">T</span><span class="char">H</span><span class="char">E</span>&nbsp;
+                    <span class="char">M</span><span class="char">I</span><span class="char">N</span><span
+                        class="char">D</span><span class="char">S</span>
+                </h1>
+                <p class="intro-minds-subtitle">The people turning bold ideas into extraordinary digital experiences.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="team-bg-effects services-bg-effects">
+        <div class="services-hex-grid"></div>
+        <div class="ambient-glow-1"></div>
+        <div class="ambient-glow-2"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-wrapper">
+                <img src="ils_collectives_logo.png" alt="ILS Collectives" class="nav-logo">
+
+                <div class="brand-text">
+                    <a href="index.html" class="logo">
+                        ILS <span>Collectives</span>
+                    </a>
+
+                    <span class="brand-subtitle">
+                        A UNIT OF EV GROUPS
+                    </span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contactus.html" class="nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="team.html" class="mobile-link">Team</a>
+        <a href="portfolio.html" class="mobile-link">Portfolio</a>
+        <a href="careers.html" class="mobile-link">Careers</a>
+        <a href="contactus.html" class="mobile-link">Contact Us</a>
+    </div>
+
+    <!-- ULTRA-PREMIUM CEO INTRODUCTION SECTION       -->
+    <section id="ceo-intro-section" class="ceo-intro-section">
+
+        <div class="ceo-bg-layer" aria-hidden="true">
+            <div class="ceo-spotlight-beam ceo-spotlight-left" id="ceo-spotlight-left"></div>
+            <div class="ceo-spotlight-beam ceo-spotlight-right" id="ceo-spotlight-right"></div>
+            <div class="ceo-horizon-flare" id="ceo-horizon-flare"></div>
+            <div class="ceo-anamorphic-beam" id="ceo-anamorphic-beam"></div>
+            <div class="ceo-mesh-orb ceo-mesh-orb-1"></div>
+            <div class="ceo-mesh-orb ceo-mesh-orb-2"></div>
+            <div class="ceo-mesh-orb ceo-mesh-orb-3"></div>
+            <div class="ceo-grid-overlay"></div>
+            <div class="ceo-silver-line ceo-silver-line-1"></div>
+            <div class="ceo-silver-line ceo-silver-line-2"></div>
+            <div class="ceo-silver-line ceo-silver-line-3"></div>
+            <canvas id="ceo-particles-canvas"></canvas>
+            <div class="ceo-aurora"></div>
+            <div id="ceo-cursor-light" class="ceo-cursor-light"></div>
+        </div>
+
+        <div class="ceo-intro-container">
+
+            <div class="ceo-portrait-col" id="ceo-portrait-col">
+
+                <div class="ceo-portrait-fog"></div>
+
+                <div class="ceo-geo ceo-geo-1"></div>
+                <div class="ceo-geo ceo-geo-2"></div>
+                <div class="ceo-geo ceo-geo-3"></div>
+                <div class="ceo-geo ceo-geo-4"></div>
+
+                <div class="ceo-lens-flash" id="ceo-lens-flash"></div>
+
+                <div class="ceo-portrait-wrapper" id="ceo-portrait-wrapper">
+
+                    <div class="ceo-shockwave-ring" id="ceo-shockwave-ring"></div>
+                    <div class="ceo-orbital-ring ceo-orbital-1"></div>
+                    <div class="ceo-orbital-ring ceo-orbital-2"></div>
+
+                    <div class="ceo-halo"></div>
+                    <div class="ceo-halo ceo-halo-2"></div>
+
+                    <div class="ceo-ring-outer"></div>
+                    <div class="ceo-ring-inner"></div>
+
+                    <div class="ceo-glass-frame">
+                        <div class="ceo-liquid-border"></div>
+
+                        <div class="ceo-portrait-img-wrap">
+                            <img src="Pravin_CEO.png" alt="Pravin – CEO/Founder, ILS Collectives"
+                                class="ceo-portrait-img" id="ceo-portrait-img">
+                            <div class="ceo-glass-reflection"></div>
+                            <div class="ceo-flash-shine" id="ceo-flash-shine"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="ceo-pulse-ring"></div>
+                    <div class="ceo-pulse-ring ceo-pulse-ring-2"></div>
+
+                </div>
+
+            </div>
+
+            <div class="ceo-details-col" id="ceo-details-col">
+
+
+                <div class="ceo-eyebrow" id="ceo-eyebrow">
+                    <span class="ceo-eyebrow-dot"></span>
+                    Meet Our Visionary Leader
+                    <span class="ceo-eyebrow-dot"></span>
+                </div>
+
+                <h2 class="ceo-intro-heading" id="ceo-intro-heading">
+                    Introducing Our CEO
+                    <span class="ceo-heading-line" aria-hidden="true"></span>
+                </h2>
+
+                <div class="ceo-name-wrap" id="ceo-name-wrap">
+                    <span class="ceo-name-text" id="ceo-name-text">
+                        <span class="ceo-name-char">P</span><span class="ceo-name-char">r</span><span
+                            class="ceo-name-char">a</span><span class="ceo-name-char">v</span><span
+                            class="ceo-name-char">i</span><span class="ceo-name-char">n</span>
+                    </span>
+                </div>
+
+                <p class="ceo-designation" id="ceo-designation">
+                    <span class="ceo-designation-glow">CEO / FOUNDER</span>
+                </p>
+
+                <div class="ceo-detail-divider" id="ceo-detail-divider"></div>
+
+                <div class="ceo-bio" id="ceo-bio">
+                    <p>At ILS Collectives, we turn ideas into impactful brands.Through strategic branding, PR, and digital solutions, we build trust, create meaningful connections, and drive growth.
+With creativity and precision, we create brands that don’t just stand out—but leave a lasting legacy.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- /CEO INTRO SECTION -->
+
+    <!-- Team Content Section -->
+    <section id="team-content" class="team-section">
+        <div class="team-grid">
+
+
+            <div class="team-row top-row">
+
+                <div class="prem-team-card">
+                    <div class="team-border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="portrait-container">
+                            <div class="orbiting-particles"></div>
+                            <div class="portrait-placeholder">
+                                <img src="Kiruthiga_CD.jpeg" alt="Kiruthiga" class="team-photo">
+                            </div>
+                        </div>
+                        <h3 class="prem-team-title">Kiruthiga</h3>
+                        <h4 class="prem-team-role">Creative Director</h4>
+                        <p class="prem-team-desc">Crafting unforgettable visual experiences.</p>
+                    </div>
+                </div>
+
+                <div class="prem-team-card">
+                    <div class="team-border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="portrait-container">
+                            <div class="orbiting-particles"></div>
+                            <div class="portrait-placeholder">
+                                <img src="Akash_SEO.png" alt="Akash_SEO" class="team-photo">
+                            </div>
+                        </div>
+                        <h3 class="prem-team-title">Akash</h3>
+                        <h4 class="prem-team-role">SEO Specialist</h4>
+                        <p class="prem-team-desc">Mastering visibility through data-driven search.</p>
+                    </div>
+                </div>
+
+                <div class="prem-team-card">
+                    <div class="team-border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="portrait-container">
+                            <div class="orbiting-particles"></div>
+                            <div class="portrait-placeholder">
+                                <img src="Priya_OM.png" alt="Priya_OM" class="team-photo">
+                            </div>
+                        </div>
+                        <h3 class="prem-team-title">Priyadharshini</h3>
+                        <h4 class="prem-team-role">Operational Manager</h4>
+                        <p class="prem-team-desc">Ensuring seamless execution in every project.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="team-row bottom-row">
+
+                <div class="prem-team-card">
+                    <div class="team-border-trace"></div>
+                    <div class="prem-card-content">
+                        <div class="portrait-container">
+                            <div class="orbiting-particles"></div>
+                            <div class="portrait-placeholder">
+                                <img src="Sreeman_BDE.png" alt="Sreeman_BDE" class="team-photo">
+                            </div>
+                        </div>
+                        <h3 class="prem-team-title">Sreeman</h3>
+                        <h4 class="prem-team-role">Business Development Executive</h4>
+                        <p class="prem-team-desc">Building partnerships and accelerating growth.</p>
+                    </div>
+                </div>
+    </section>
+
+    <section class="team-cta-section block-reveal">
+        <div class="container text-center">
+            <h2 class="cta-title">Together, We Build Extraordinary<br>Digital Experiences</h2>
+            <p class="cta-subtitle">"Innovation begins with passionate minds working together."</p>
+            <a href="contactus.html" class="magnetic-btn cta-btn">
+                Let's Work Together
+                <div class="btn-glow"></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-row">
+                        <img src="ils_collectives_logo.png" alt="ILS Collectives" class="ils-logo-footer">
+                        <div class="brand-wrapper">
+                            <a href="index.html" class="logo">ILS <span>Collectives</span></a>
+                            <span class="brand-subtitle">A Unit of EV Groups</span>
+                        </div>
+                        <img src="EV_Groups_logo.png" alt="EV Groups" class="ils-logo-footer">
+                    </div>
+                    <p class="footer-desc"> Designing digital success stories.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ilscollectives_/" target="_blank"
+                            class="social-icon magnetic-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/ils-collectives/posts/?feedView=all" target="_blank" class="social-icon magnetic-btn"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon magnetic-btn"><i
+                                class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.threads.com/@ilscollectives_?igshid=NTc4MTIwNjQ2YQ%3D%3D" target="_blank"
+                            class="social-icon magnetic-btn"><i class="fa-brands fa-threads"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon magnetic-btn"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/7708422420" target="_blank" class="social-icon magnetic-btn"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Direct Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="team.html">Team</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contactus.html">Contact Us</a>
+                </div>
+                <div class="footer-locations">
+                    <h4>Available In</h4>
+                    <ul>
+                        <li><a href="contactus.html">Pondicherry</a></li>
+                        <li><a href="contactus.html">Coimbatore</a></li>
+                        <li><a href="contactus.html">Chennai</a></li>
+                        <li><a href="contactus.html">Bangalore</a></li>
+                        <li><a href="contactus.html">Kerala</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="mailto:support@ilscollectives.com" class="email-link">support@ilscollectives.com</a>
+                    <p><a href="tel:+917708422420" style="color: inherit; text-decoration: none;">+91 7708422420</a></p>
+                    <p><a href="tel:+917904530400" style="color: inherit; text-decoration: none;">+91 7904530400</a></p>
+                    <p style="color: var(--text-silver); margin-top: 0.8rem;"><a
+                            href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011"
+                            target="_blank" style="color: inherit; text-decoration: none;">Address: No: 45 1 st floor,
+                            3rd cross st, Venkata Nagar, Puducherry- 605011</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ILS Collectives. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917708422420?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+        target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Chatbot Integration -->
+    <div class="chatbot-container">
+        <div class="chatbot-window glass-card">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fa-solid fa-robot"></i> ILS Collectives Assistant
+                </div>
+                <button class="chatbot-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chatbot-body">
+                <div class="chat-msg bot-msg">
+                    <p>Hi there! How can we help you elevate your digital presence today?</p>
+                </div>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" placeholder="Type your message..." id="chat-input" disabled>
+                <button id="chat-send" disabled><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-toggle magnetic-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+            <div class="btn-glow"></div>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+
+    <script src="script.js"></script>
+
+    <script src="cursor.js"></script>
+
+    <script src="team.js"></script>
+</body>
+
+</html>

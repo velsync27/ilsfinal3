@@ -1,0 +1,347 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILS Collectives | Designing digital success stories</title>
+    <meta name="description" content="We create powerful digital experiences, content, and growth strategies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" href="ils_collectives_logo.png" type="image/png">
+    
+    <style>
+        .careers-container {
+            padding: 6rem 1rem 3rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        
+        .careers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+            padding-bottom: 5rem;
+        }
+
+        .career-card {
+            position: relative;
+            background: rgba(10, 15, 25, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 174, 239, 0.2);
+            border-radius: 24px;
+            padding: 2.5rem 2rem;
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            cursor: none;
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+            overflow: hidden;
+            opacity: 0; /* for GSAP */
+            transform: translateY(30px);
+        }
+
+        .career-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 50%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0,174,239,0.2), transparent);
+            transform: skewX(-20deg);
+            z-index: 1;
+            transition: none;
+        }
+
+        .career-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(0, 174, 239, 0.8);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(0, 174, 239, 0.3), inset 0 0 20px rgba(0, 174, 239, 0.1);
+        }
+
+        .career-card:hover::before {
+            animation: cardShine 1s ease-out;
+        }
+
+        @keyframes cardShine {
+            0% { left: -100%; }
+            100% { left: 200%; }
+        }
+
+        .career-role {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #00D4FF;
+            margin-bottom: 0.5rem;
+            z-index: 2;
+        }
+
+        .career-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.8rem;
+            color: #FFF;
+            margin-bottom: 1rem;
+            z-index: 2;
+            transition: color 0.3s;
+        }
+
+        .career-card:hover .career-title {
+            color: #00D4FF;
+        }
+
+        .career-desc {
+            color: #A0AAB2;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            flex-grow: 1;
+            z-index: 2;
+        }
+
+        .career-btn {
+            padding: 0.8rem 1.5rem;
+            font-size: 0.9rem;
+            background: rgba(0,174,239,0.1);
+            border: 1px solid rgba(0,174,239,0.4);
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            transition: all 0.3s;
+            z-index: 2;
+        }
+
+        .career-card:hover .career-btn {
+            background: #00D4FF;
+            color: #05070A;
+            box-shadow: 0 0 15px rgba(0,174,239,0.6);
+        }
+    </style>
+<link rel="stylesheet" href="responsive-fix.css"></head>
+<body>
+    <div class="cursor-glow"></div>
+
+    <canvas id="bg-canvas"></canvas>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="brand-wrapper">
+    <img src="ils_collectives_logo.png" alt="ILS Collectives" class="nav-logo">
+
+    <div class="brand-text">
+        <a href="index.html" class="logo">
+            ILS <span>Collectives</span>
+        </a>
+
+        <span class="brand-subtitle">
+            A UNIT OF EV GROUPS
+        </span>
+    </div>
+</div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+                <a href="contactus.html" class="nav-link">Contact Us</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <div class="close-menu"><i class="fa-solid fa-xmark"></i></div>
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About</a>
+        <a href="services.html" class="mobile-link">Services</a>
+        <a href="team.html" class="mobile-link">Team</a>
+        <a href="portfolio.html" class="mobile-link">Portfolio</a>
+        <a href="careers.html" class="mobile-link">Careers</a>
+        <a href="contactus.html" class="mobile-link">Contact Us</a>
+    </div>
+
+
+
+<!-- Careers Hero Section -->
+    <section id="careers-hero" style="padding-top: 10rem; text-align: center; position: relative;">
+        <div class="careers-container">
+            <h1 class="intro-minds-title block-reveal" style="font-family: 'Playfair Display', serif; font-size: clamp(3rem, 6vw, 5rem); color: #FFF; text-shadow: 0 0 20px rgba(255,255,255,0.3); margin-bottom: 1.5rem;">
+                Join Our <span style="color: #00D4FF; font-family: 'Space Grotesk', sans-serif;">Vision</span>
+            </h1>
+            <p class="intro-minds-subtitle block-reveal" style="margin: 0 auto 3rem; color: #A0AAB2; max-width: 600px; font-size: 1.2rem;">
+                We are always looking for passionate, driven individuals to craft the future of digital experiences with us.
+            </p>
+            
+            <div class="careers-grid">
+                
+                <a href="https://docs.google.com/forms" target="_blank" class="career-card">
+                    <h4 class="career-role">Design</h4>
+                    <h3 class="career-title">UI/UX Designer</h3>
+                    <p class="career-desc">
+                        Shape elegant, premium user interfaces that engage and convert. Master of Figma and modern design principles.
+                    </p>
+                    <div class="career-btn magnetic-btn">Apply Now</div>
+                </a>
+
+                <a href="https://docs.google.com/forms" target="_blank" class="career-card">
+                    <h4 class="career-role">Marketing</h4>
+                    <h3 class="career-title">SEO Specialist</h3>
+                    <p class="career-desc">
+                        Drive organic growth with data-driven strategies, keyword mastery, and technical SEO expertise.
+                    </p>
+                    <div class="career-btn magnetic-btn">Apply Now</div>
+                </a>
+
+                <a href="https://docs.google.com/forms" target="_blank" class="career-card">
+                    <h4 class="career-role">Engineering</h4>
+                    <h3 class="career-title">Frontend Developer</h3>
+                    <p class="career-desc">
+                        Bring luxury designs to life with precise code, ThreeJS, GSAP, and buttery-smooth animations.
+                    </p>
+                    <div class="career-btn magnetic-btn">Apply Now</div>
+                </a>
+
+                <a href="https://docs.google.com/forms" target="_blank" class="career-card">
+                    <h4 class="career-role">Content</h4>
+                    <h3 class="career-title">Content Strategist</h3>
+                    <p class="career-desc">
+                        Craft compelling narratives that build authority, engage audiences, and define brand voice.
+                    </p>
+                    <div class="career-btn magnetic-btn">Apply Now</div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-row">
+                        <img src="ils_collectives_logo.png" alt="ILS Collectives" class="ils-logo-footer">
+                        <div class="brand-wrapper">
+                            <a href="index.html" class="logo">ILS <span>Collectives</span></a>
+                            <span class="brand-subtitle">A Unit of EV Groups</span>
+                        </div>
+                        <img src="EV_Groups_logo.png" alt="EV Groups" class="ils-logo-footer">
+                    </div>
+                    <p class="footer-desc"> Designing digital success stories.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/ilscollectives_/" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.threads.com/@ilscollectives_?igshid=NTc4MTIwNjQ2YQ%3D%3D" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-threads"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/7708422420" target="_blank" class="social-icon magnetic-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Direct Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="services.html">Services</a>
+                    <a href="team.html">Team</a>
+                    <a href="portfolio.html">Portfolio</a>
+                    <a href="careers.html">Careers</a>
+                    <a href="contactus.html">Contact Us</a>
+                </div>
+                <div class="footer-locations">
+                    <h4>Available In</h4>
+                    <ul>
+                        <li><a href="contactus.html">Pondicherry</a></li>
+                        <li><a href="contactus.html">Coimbatore</a></li>
+                        <li><a href="contactus.html">Chennai</a></li>
+                        <li><a href="contactus.html">Bangalore</a></li>
+                        <li><a href="contactus.html">Kerala</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <a href="mailto:support@ilscollectives.com" class="email-link">support@ilscollectives.com</a>
+                    <p><a href="tel:+917708422420" style="color: inherit; text-decoration: none; user-select: auto; cursor: text;">+91 7708422420</a></p>
+                    <p><a href="tel:+917904530400" style="color: inherit; text-decoration: none; user-select: auto; cursor: text;">+91 7904530400</a></p>
+                    <a href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011" target="_blank">
+                    </a>
+
+                    <p style="color: var(--text-silver); margin-top: 0.8rem;"><a href="https://www.google.com/maps?q=No:+45+1+st+floor,+3rd+cross+st,+Venkata+Nagar,+Puducherry-+605011" target="_blank" style="color: inherit; text-decoration: none; user-select: auto;">Address: No: 45 1 st floor, 3rd cross st, Venkata Nagar, Puducherry- 605011</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ILS Collectives. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917708422420?text=Hello!%20I%20would%20like%20to%20know%20more%20about%20your%20services."target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    
+    <!-- Chatbot Integration -->
+    <div class="chatbot-container">
+        <div class="chatbot-window glass-card">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <i class="fa-solid fa-robot"></i> ILS Collectives Assistant
+                </div>
+                <button class="chatbot-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="chatbot-body">
+                <div class="chat-msg bot-msg">
+                    <p>Hi there! How can we help you elevate your digital presence today?</p>
+                </div>
+            
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" placeholder="Type your message..." id="chat-input" disabled>
+                <button id="chat-send" disabled><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chatbot-toggle magnetic-btn">
+            <i class="fa-solid fa-comment-dots"></i>
+            <div class="btn-glow"></div>
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    
+    <script src="script.js"></script>
+    
+    <script src="cursor.js"></script>
+
+    <script>
+        // GSAP Animations for Careers Grid
+        document.addEventListener('DOMContentLoaded', () => {
+            gsap.registerPlugin(ScrollTrigger);
+
+            const cards = gsap.utils.toArray('.career-card');
+            
+            gsap.to(cards, {
+                y: 0,
+                opacity: 1,
+                duration: 0.8,
+                stagger: 0.15,
+                ease: 'power3.out',
+                scrollTrigger: {
+                    trigger: '.careers-grid',
+                    start: 'top 85%',
+                }
+            });
+        });
+    </script>
+</body>
+</html>
